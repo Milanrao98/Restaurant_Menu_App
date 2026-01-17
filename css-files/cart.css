@@ -1,0 +1,25 @@
+.button-container {
+    display: flex;
+    justify-content: center; 
+    align-items: center; 
+    padding: 20px 0; 
+}
+
+#placeOrder{
+    padding: 10px 20px;
+    font-size: 16px;
+    color: white;
+    background-color: red;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+#placeOrder:hover {
+    background-color: darkred;
+}
+
+.disabled{
+    opacity: .5;
+}

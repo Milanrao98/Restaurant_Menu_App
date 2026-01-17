@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Signup</title>
+    <link rel="stylesheet" href="./css-files/common.css">
+    <link rel="stylesheet" href="./css-files/signUp.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-left">
+            <a href="./index.html"><img src="./Resources/logo.png" alt="Logo"></a>
+        </div>
+    </nav>
+    
+    <div class="signup-body">
+        <form id="submit">
+            <h2>Let us know about you!</h2>
+            
+            <label for="fullName">Full Name :</label>
+            <input id="fullName" type="text" placeholder="Enter your name" required>
+            
+            <label for="email">Email Address :</label>
+            <input id="email" type="email" placeholder="Enter your email address" required>
+            
+            <label for="mobile">Mobile Number :</label>
+            <input id="mobile" type="tel" placeholder="Enter your mobile number" required>
+            
+            <input type="submit" value="Register">
+
+            <p>already a customer?  <a href="./signIn.html" id="Login">Login</a></p>
+        </form>
+    </div>
+    
+    <script src="./js-files/signup.js"></script>
+</body>
+</html>

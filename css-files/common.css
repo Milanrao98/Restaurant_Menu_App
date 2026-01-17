@@ -1,0 +1,272 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    user-select: none;
+}
+body{
+    width: 100%;
+}
+/* =====Universal Effects======== */
+.Underline-Effect li {
+    position: relative;
+    padding-bottom: 2px;
+}
+.nav-menu li a {
+    color: white; 
+    text-decoration: none; 
+}
+
+.nav-menu li a:visited {
+    color: white; 
+}
+
+.Underline-Effect li::after {
+    content: ''; 
+    width: 0%;
+    height: 3px; 
+    background-color: grey; 
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    transition: width 0.3s ease-in-out;
+}
+.Underline-Effect li:hover{
+    color: gray;
+}
+
+.Underline-Effect li:hover::after{
+    width:100%;
+}
+
+.nav-right p {
+    color: red;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.button{
+    background-color: black;
+    position: absolute;
+    bottom: 0;
+    color: white;
+    padding: 0.5rem;
+    margin-bottom: 0.5rem;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+    transition: all 0.5s ease-in-out;
+}
+
+.button:hover{
+    transform: scale(1.1);
+}
+
+.section-heading{
+    text-align: center;
+    font-size: 1.5rem;
+    font-family: sans-serif;
+    font-weight: 600;
+    margin-top: 2.5rem;
+    margin-bottom: 2.5rem;
+    position: relative;
+}
+
+.section-heading::after {
+    content: "";
+    position: absolute;
+    bottom: -5px;
+    left: 50%;
+    transform: translateX(-50%); 
+    width: 3rem; 
+    height: 3px;
+    background-color: red; 
+    border-radius: 2px; 
+}
+
+/* =====Universal Effects======== */
+
+/* ======NavBar===== */
+.navbar{
+    height: 15vh;
+    width: 100%;
+    display: flex;
+    background-color: rgb(38, 38, 38);
+    /* justify-content: space-around; */
+}
+
+.nav-left{
+    width: 10vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.nav-left img{
+    width: 6vw;
+    height: 12vh;
+    object-fit: contain;
+}
+
+
+
+.nav-right{
+    width: 90vw;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    padding-right: 1rem;
+}
+
+.nav-menu{
+    list-style-type: none;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    width: 45vw;
+
+}
+
+.nav-menu li{
+    display: inline;
+    color: white;
+    cursor: pointer;
+}
+
+#login-button{
+    cursor: pointer;
+    color: white;
+    background-color: rgb(249, 52, 52);
+    border-radius: 5px;
+    border: none;
+    padding: 0.4rem;
+}
+
+#login-button:hover{
+    background-color: rgb(199, 5, 5);
+}
+
+/* ======NavBar===== */
+/*====== Footer =======*/
+
+footer{
+    width: 100%;
+    height: 300px;
+    background-color: rgb(38, 38, 38);
+    color: white;
+    display: flex;
+    flex-direction: column;
+
+}
+
+.footer-main {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+    align-items: flex-start;
+    justify-items: center;
+    padding: 2rem 5%;
+    flex-grow: 1;
+}
+
+.footer-logo img {
+    width: 120px;
+    height: auto;
+}
+
+.footer-heading {
+    color: red;
+    font-size: 1.2rem;
+    font-weight: bold;
+    margin-bottom: 1rem;
+}
+
+.links p {
+    margin: 0.5rem 0;
+    cursor: pointer;
+}
+.links p:hover {
+    text-decoration: underline;
+    color: red;
+}
+
+.Social-links {
+    margin: 1rem 0;
+}
+.Social-links a {
+    text-decoration: none;
+    color: white;
+    margin: 0 0.3rem;
+}
+.Social-links a:hover {
+    color: red;
+}
+
+.Subscribe {
+    display: flex;
+    margin-top: 1rem;
+}
+.Subscribe input {
+    padding: 0.5rem;
+    border: 1px solid #ccc;
+    border-radius: 5px 0 0 5px;
+    width: 250px;
+}
+.Subscribe button {
+    padding: 0.5rem 1rem;
+    border: none;
+    background-color: red;
+    color: white;
+    border-radius: 0 5px 5px 0;
+    cursor: pointer;
+}
+.Subscribe button:hover {
+    background-color: darkred;
+}
+
+.footer-bottom {
+    font-size: 0.8rem;
+    text-align: center;
+}
+
+
+
+/*======Media Queries=======*/
+
+@media screen and (max-width:1100px) {
+
+    .nav-menu{
+        width: 55vw;
+    }
+}
+
+@media screen and (max-width:760px) {
+
+    .nav-menu{
+        width: 65vw;
+    }
+
+    footer{
+        height: auto;
+    }
+    .footer-logo img {
+        display: 50px;
+    }
+
+    .footer-main {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+    .Subscribe {
+        flex-direction: column;
+        align-items: center;
+    }
+    .Subscribe input, .Subscribe button {
+        width: 100%;
+        border-radius: 5px;
+        margin: 0.3rem 0;
+    }
+}
+
+/*======Media Queries=======*/

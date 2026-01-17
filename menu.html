@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" type="text/css" href="./css-files/index.css">
+    <link rel="stylesheet" href="./css-files/common.css">
+    <link rel="stylesheet" type="text/css" href="./css-files/menu.css">
+    <link href="https://fonts.googleapis.com/css2?family=Chocolate+Classical+Sans&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="menu-banner">
+        <h1>OUR MENU</h1>
+    </div>
+    <div class="menu-search">
+        <input type="text" placeholder="What do you want to search?" id="search-input">
+        <div class="menu-search-categories" id ="category-container">
+            <button class="Active">All</button>
+            <button data-category = "Beverage">Beverages</button>
+            <button data-category = "Main Course">Main Course</button>
+            <button data-category = "Dessert">Dessert</button>
+        </div>
+    </div>
+    
+    <div class="menu-section-search hidden">
+        <p>Search Result</p>
+        <div class="menu-search-container">           
+        </div>  
+    </div>    
+
+    <div class="menu-section">
+        <p>Best Seller</p>
+        <div class="menu-cards-container">           
+        </div>  
+    </div>    
+
+    <script src="./js-files/Common.js"></script>
+    <script src="./js-files/menulist.js"></script>
+    <script src="./js-files/menu.js"></script>
+</body>
+</html>
